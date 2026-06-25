@@ -1,0 +1,12 @@
+application_id,applicant_name,email,job_title,company,experience_years,application_date,status
+APP001,James Maina,james@example.com,Frontend Developer,TechNova,2,2026-06-01,Under Review
+APP002,Mercy Wairimu,mercy@example.com,Backend Developer,CodeHub,3,2026-06-02,Interview Scheduled
+APP003,Daniel Kiprono,daniel@example.com,UI UX Designer,Creative Labs,1,2026-06-03,Rejected
+APP004,Esther Akinyi,esther@example.com,React Developer,Digital Kenya,2,2026-06-05,Accepted
+APP005,John Mutiso,john@example.com,Full Stack Developer,CloudTech,4,2026-06-07,Under Review
+APP006,Ann Njeri,ann@example.com,Frontend Developer,NextGen Systems,1,2026-06-08,Interview Scheduled
+APP007,Kevin Otieno,kevin@example.com,Software Engineer,TechNova,3,2026-06-09,Under Review
+APP008,Sarah Chepkemoi,sarah@example.com,React Developer,InnovateX,2,2026-06-10,Accepted
+APP009,Paul Mwangi,paul@example.com,Frontend Developer,CodeWorks,2,2026-06-11,Rejected
+APP010,Faith Wambui,faith@example.com,Full Stack Developer,Digital Kenya,5,2026-06-12,Interview Scheduled
+

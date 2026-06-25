@@ -1,0 +1,11 @@
+booking_id,customer_name,email,hotel_name,room_type,check_in,check_out,total_amount,payment_status
+BK001,John Kamau,john@example.com,Sarova Stanley,Deluxe,2026-06-10,2026-06-15,75000,Paid
+BK002,Mary Wanjiku,mary@example.com,Sarova Whitesands,Executive,2026-06-12,2026-06-16,92000,Paid
+BK003,Peter Mwangi,peter@example.com,Sarova Panafric,Standard,2026-06-18,2026-06-20,28000,Pending
+BK004,Grace Achieng,grace@example.com,Sarova Imperial,Suite,2026-06-20,2026-06-25,120000,Paid
+BK005,David Otieno,david@example.com,Sarova Mara Camp,Tent,2026-07-01,2026-07-05,85000,Pending
+BK006,Susan Njeri,susan@example.com,Sarova Stanley,Deluxe,2026-07-03,2026-07-08,80000,Paid
+BK007,Kevin Kiptoo,kevin@example.com,Sarova Whitesands,Standard,2026-07-05,2026-07-09,45000,Paid
+BK008,Faith Wambui,faith@example.com,Sarova Panafric,Executive,2026-07-10,2026-07-14,68000,Pending
+BK009,Brian Mutua,brian@example.com,Sarova Imperial,Suite,2026-07-15,2026-07-20,130000,Paid
+BK010,Lucy Chebet,lucy@example.com,Sarova Mara Camp,Tent,2026-07-18,2026-07-22,90000,Paid
