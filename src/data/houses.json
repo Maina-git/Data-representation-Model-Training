@@ -1,0 +1,62 @@
+[
+  {
+    "rooms": 1,
+    "bathrooms": 1,
+    "size": 45,
+    "price": 120000
+  },
+  {
+    "rooms": 2,
+    "bathrooms": 1,
+    "size": 60,
+    "price": 180000
+  },
+  {
+    "rooms": 2,
+    "bathrooms": 2,
+    "size": 75,
+    "price": 250000
+  },
+  {
+    "rooms": 3,
+    "bathrooms": 2,
+    "size": 90,
+    "price": 320000
+  },
+  {
+    "rooms": 3,
+    "bathrooms": 3,
+    "size": 120,
+    "price": 420000
+  },
+  {
+    "rooms": 4,
+    "bathrooms": 3,
+    "size": 150,
+    "price": 520000
+  },
+  {
+    "rooms": 4,
+    "bathrooms": 4,
+    "size": 180,
+    "price": 650000
+  },
+  {
+    "rooms": 5,
+    "bathrooms": 4,
+    "size": 210,
+    "price": 760000
+  },
+  {
+    "rooms": 5,
+    "bathrooms": 5,
+    "size": 250,
+    "price": 900000
+  },
+  {
+    "rooms": 6,
+    "bathrooms": 5,
+    "size": 300,
+    "price": 1100000
+  }
+]
